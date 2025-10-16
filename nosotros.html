@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Butter - Sobre Nosotros</title>
+    <link rel="stylesheet" href="nosotros.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+     <!-- Header -->
+    <header class="main-header">
+        <div class="logo">
+            <div class="tortita">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                <!-- Base del pastel -->
+                <rect x="10" y="30" width="44" height="20" rx="3" ry="3" fill=" #e9e5f2" stroke="#d17b7b" stroke-width="2"/>
+                <!-- Relleno -->
+                <rect x="10" y="25" width="44" height="8" rx="3" ry="3" fill="#fff2c4" stroke="#e4c77f" stroke-width="2"/>
+                <!-- Velita -->
+                <rect x="30" y="10" width="4" height="10" fill="#d17b7b"/>
+                <circle cx="32" cy="8" r="3" fill="#ffd95b"/>
+                </svg>
+            </div>
+            <h1>Sweet<span>Butter</span></h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <img src="imgcrema.png" alt="" class="hero-img">
+            <div class="hero-text">
+                <h2>Sobre<span> Nosotros</span></h2>
+            </div>
+        </section>
+                <!-- Dato curioso -->
+        <section class="dato-curioso">
+            <p id="dato" style="display:none;">
+                ¿Sabías que en Sweet Butter puedes personalizar la cantidad de azúcar y tipo de harina en cada postre? 💛
+            </p>
+            <button onclick="mostrarDato()" class="btn-dato">Dato de Sweet Butter</button>
+        </section>
+        <!-- Misión, Visión y Valores -->
+        <section class="sobre-nosotros">
+            <article class="sobre-nosotros__bloque">
+                <h3 class="sobre-nosotros__titulo">Misión</h3>
+                <p class="sobre-nosotros__texto">
+                    En Sweet Butter, creamos postres personalizados que se adaptan a ti.
+                    Puedes elegir la cantidad y tipo de azúcar, la harina (tradicional o de almendra) y si deseas opciones con o sin gluten, para que cada dulce sea exactamente como lo imaginas.
+                    Elaboramos con ingredientes frescos, amor y dedicación, cuidando cada detalle para que cada mordida sea un momento especial, lleno de sabor, ternura y alegría.
+                </p>
+            </article>
+
+            <article class="sobre-nosotros__bloque">
+                <h3 class="sobre-nosotros__titulo">Visión</h3>
+                <p class="sobre-nosotros__texto">
+                    Ser una repostería artesanal reconocida por transformar cada antojo en una experiencia única, donde la personalización, la frescura y el toque cálido del color amarillo pastel hagan de Sweet Butter sinónimo de dulzura auténtica y bienestar para todos los gustos y necesidades.
+                </p>
+            </article>
+
+            <article class="sobre-nosotros__bloque">
+                <h3 class="sobre-nosotros__titulo">Valores</h3>
+                <ul class="sobre-nosotros__lista">
+                    <li class="sobre-nosotros__item">Personalización Total.</li>
+                    <li class="sobre-nosotros__item">Amor en cada detalle</li>
+                    <li class="sobre-nosotros__item">Creatividad artesanal</li>
+                    <li class="sobre-nosotros__item">Eficiencia.</li>
+                    <li class="sobre-nosotros__item">Alegría y calidez</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <section class="footer__section">
+        <h2 class="footer__title">Sucursales</h2>
+        <article class="footer__sucursal">
+            <h2 class="footer__title">Central</h2>
+            <p class="footer__text">Calle Colombia y Antezana</p>
+        </article>
+        <article class="footer__sucursal">
+            <h2 class="footer__title">Sucursal</h2>
+            <p class="footer__text">Av. América</p>
+        </article>
+        </section>
+        <section class="footer__section">
+        <h2 class="footer__redes">Siguenos!</h2>
+        <article class="footer__redes">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-tiktok"></i>
+            <i class="fa-brands fa-square-instagram"></i>
+        </article>
+        </section>
+        <section class="footer__section footer__contactos">
+        <h2 class="footer__title">Contactos</h2>
+        <ul class="footer__list">
+            <li class="footer__list-uno"><i class="fa-solid fa-phone"></i> Cel: 61688955</li>
+            <li class="footer__list-dos"> <i class="fa-solid fa-envelope"></i> sweetbutter.shop@gmail.com</li>
+        </ul>
+        </section>
+    </footer>
+    <script src="nosotros.js"></script>
+</body>
+</html>

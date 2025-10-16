@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Butter - Productos</title>
+    <link rel="stylesheet" href="productos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="main-header">
+    <div class="logo">
+      <div class="tortita">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <!-- Base del pastel -->
+        <rect x="10" y="30" width="44" height="20" rx="3" ry="3" fill=" #e9e5f2" stroke="#d17b7b" stroke-width="2"/>
+        <!-- Relleno -->
+        <rect x="10" y="25" width="44" height="8" rx="3" ry="3" fill="#fff2c4" stroke="#e4c77f" stroke-width="2"/>
+        <!-- Velita -->
+        <rect x="30" y="10" width="4" height="10" fill="#d17b7b"/>
+        <circle cx="32" cy="8" r="3" fill="#ffd95b"/>
+        </svg>
+      </div>
+        <h1>Sweet<span>Butter</span></h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+    <div class="cart-container">
+      <i class="fa-solid fa-cart-shopping" id="cart-icon"></i>
+      <span id="cart-count">0</span>
+    </div>
+  </header>
+  <main>
+    <!-- Hero-->
+    <section class="hero">
+      <img src="imgcrema.png" alt="Postres Sweet Butter" class="hero-img">
+      <div class="hero-text">
+        <h2>Dulzura hecha <span>con amor</span></h2>
+        <p>Descubre nuestros postres artesanales, listos para endulzar tu día.</p>
+      </div>
+    </section>
+
+    <!-- Productos-->
+    <section class="productos">
+      <h2>Nuestros Productos</h2>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://i.pinimg.com/736x/fd/2d/76/fd2d7659a83ecf92a48c261340c8829c.jpg" alt="Brownies de limón">
+          <h3>Brownies de limón </h3>
+          <p>Cubiertos de glaseado, ligero y dulce.</p>
+          <span class="price">Bs 20</span>
+          <button class="customize-btn" data-product="Brownies de limón">+</button>
+        </div>
+
+        <div class="product-card">
+          <img src="https://i.pinimg.com/736x/9f/d2/a4/9fd2a4b331c3a67dd92bc648effb0079.jpg" alt="Panqueques">
+          <h3>Panqueques</h3>
+          <p>Esponjosos, con un toque de miel y mantequilla derretida.</p>
+          <span class="price">Bs 25</span>
+          <button class="customize-btn" data-product="Panqueques">+</button>
+        </div>
+
+        <div class="product-card">
+          <img src="https://i.pinimg.com/736x/a3/3d/da/a33dda7763dd8fae6b1f8280fdab89bd.jpg" alt="Queque de limón">
+          <h3>Queque de limón</h3>
+          <p>Suave y esponjoso, con un toque cítrico y glaseado brillante.</p>
+          <span class="price">Bs 45</span>
+          <button class="customize-btn" data-product="Queque de limón">+</button>
+        </div>
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/4e/34/89/4e34896aa5a53d08c714a829b5723d69.jpg" alt="Galletas de limón">
+            <h3>Galletas de limón</h3>
+            <p>Crujientes por fuera y suaves por dentro, con el toque justo de limón que las hace irresistibles.</p>
+            <span class="price">Bs 15</span>
+            <button class="customize-btn" data-product="Galletas de limón">+</button>
+          </div>
+
+        <div class="product-card">
+          <img src="https://i.pinimg.com/736x/42/22/b7/4222b701d758cafc44b5811a80c45e0f.jpg" alt="Torta de limón">
+          <h3>Torta de limón</h3>
+          <p>Húmeda y esponjosa, con un equilibrio perfecto entre dulzura y acidez, coronada con crema de limón.</p>
+          <span class="price">Bs 55</span>
+          <button class="customize-btn" data-product="Torta de limón">+</button>
+        </div>
+
+        <div class="product-card">
+          <img src="https://i.pinimg.com/736x/cf/5d/31/cf5d31b5bca23fb42f11365bc705bda9.jpg" alt="Mochis de limón">
+          <h3>Mochis de limón</h3>
+          <p>Tiernos mochis rellenos con suave crema de limón, una fusión entre lo dulce y lo refrescante.</p>
+          <span class="price">Bs 35</span>
+          <button class="customize-btn" data-product="Mochis de limón">+</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal contenido-->
+    <div class="customize-modal" id="customizeModal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h3 id="product-name"></h3>
+
+        <label>Azúcar:</label>
+        <select id="sugar">
+          <option value="blanca">Blanca</option>
+          <option value="morena">Morena</option>
+          <option value="stevia">Stevia</option>
+        </select>
+
+        <label>Harina:</label>
+        <select id="flour">
+          <option value="almendra">De almendra</option>
+          <option value="trigo">De trigo</option>
+          <option value="avena">De avena</option>
+        </select>
+
+        <label>Tipo:</label>
+        <div class="gluten-options">
+          <label><input type="radio" name="gluten" value="con" checked> Con gluten</label>
+          <label><input type="radio" name="gluten" value="sin"> Sin gluten</label>
+        </div>
+
+        <label>Especificaciones:</label>
+        <textarea id="notes" placeholder="Escribe tus indicaciones aquí..."></textarea>
+
+        <button class="add-to-cart">Añadir al carrito</button>
+      </div>
+    </div>
+
+    <!-- Modal del carrito -->
+    <div id="cart-modal" class="cart-modal">
+      <div class="cart-content">
+        <span class="close">&times;</span>
+        <h2>Tu Carrito</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: Bs <span id="cart-total">0</span></p>
+        <button id="checkout-btn">Finalizar Compra</button>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <section class="footer__section">
+      <h2 class="footer__title">Sucursales</h2>
+      <article class="footer__sucursal">
+        <h2 class="footer__title">Central</h2>
+        <p class="footer__text">Calle Colombia y Antezana</p>
+      </article>
+      <article class="footer__sucursal">
+        <h2 class="footer__title">Sucursal</h2>
+        <p class="footer__text">Av. América</p>
+      </article>
+    </section>
+    <section class="footer__section">
+      <h2 class="footer__redes">Siguenos!</h2>
+      <article class="footer__redes">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-tiktok"></i>
+        <i class="fa-brands fa-square-instagram"></i>
+      </article>
+    </section>
+    <section class="footer__section footer__contactos">
+      <h2 class="footer__title">Contactos</h2>
+      <ul class="footer__list">
+        <li class="footer__list-uno"><i class="fa-solid fa-phone"></i> Cel: 61688955</li>
+        <li class="footer__list-dos"> <i class="fa-solid fa-envelope"></i> sweetbutter.shop@gmail.com</li>
+     </ul>
+    </section>
+  </footer>
+
+<script src="productos.js"></script>
+</body>
+</html>
